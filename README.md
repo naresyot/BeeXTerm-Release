@@ -1,2 +1,2 @@
-# BeeXTerm-Release
-Public releases and installers for BeeXTerm
+# Beecon-Release
+Public releases and installers for Beecon
